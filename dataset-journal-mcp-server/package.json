@@ -1,0 +1,21 @@
+{
+  "name": "dataset-journal-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for maintaining persistent dataset journals — the LLM builds the README as it builds the dataset",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "dataset-journal-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "typescript": "^5.7.0"
+  }
+}
